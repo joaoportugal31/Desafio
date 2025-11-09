@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f3f3f3;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+form, #info {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    margin-top: 10px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.btn, .btn-sec {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-top: 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn {
+    background: #007BFF;
+    color: white;
+}
+
+.btn-sec {
+    background: #666;
+    color: white;
+}
+
+.erro {
+    color: red;
+    font-weight: bold;
+}
